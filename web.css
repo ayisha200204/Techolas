@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    height: 90px;
+    background-color: #00D2C6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 10px;
+    padding-inline: 30px;
+    z-index: 2;
+    border: 1.5px solid white;
+}
+
+.right-head{
+    display: flex;
+    gap: 60px;
+}
+
+.nav-items{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.section_1, .section_2,.section_3{
+    
+    margin-top: -10px;
+    height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+}
+
+.section_1{
+    background-image: url(./assets/bg1.png);
+}
+
+.section_2{
+    background-image: url(./assets/bg2.png);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section_3{
+    background-image: url(./assets/bg3.png);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    padding-top: 250px;
+    padding-left: 100px;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    font-size: 35px;
+}
+
+.content_2{
+    color: white;
+    text-align: center;
+}
+
+.button{
+    padding: 10px 20px;
+    border-color: white;
+    color: white;
+    border-radius: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.floating-content{
+    width: 600px;
+    padding: 30px;
+    background-color: #0a5b2b; 
+    opacity : 80.0%;
+    border-radius: 100px;
+    position: relative;
+    color: white;
+}
+
+.footer_items{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    color: white;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+footer{
+    background-color: #3e3e3e;
+    text-align: center;
+    height: 120px;
+    color: white;
+    font-size: 12px;
+}
